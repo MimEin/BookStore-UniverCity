@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/API/">
+    <Project Path="BookStore.API/BookStore.API.csproj" />
+  </Folder>
+  <Folder Name="/Application/">
+    <Project Path="BookStore.Application/BookStore.Application.csproj" />
+  </Folder>
+  <Folder Name="/Domain/">
+    <Project Path="BookStore.Domain/BookStore.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="BookStore.Infrastructure/BookStore.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Persistence/">
+    <Project Path="BookStore.Persistence/BookStore.Persistence.csproj" />
+  </Folder>
+</Solution>
