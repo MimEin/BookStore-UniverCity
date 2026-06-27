@@ -6,8 +6,9 @@ using System.Threading.Tasks;
 
 namespace BookStore.Domain.Entities
 {
-    public abstract class BaseEntiry
+    public abstract class BaseEntity
     {
         public int Id { get; set; }
+        public DateTime CreatedAt { get; set; }
     }
 }

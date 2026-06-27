@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace BookStore.Domain.Entities
 {
-    public class OrderItem :BaseEntiry
+    public class OrderItem :BaseEntity
     {
 
         public int OrderId { get; set; }

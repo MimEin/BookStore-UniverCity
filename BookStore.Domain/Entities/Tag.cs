@@ -6,10 +6,9 @@ using System.Threading.Tasks;
 
 namespace BookStore.Domain.Entities
 {
-    public class Tag :BaseEntiry
+    public class Tag :BaseEntity
     {
         public string Name { get; set; }
-        public DateTime CreatedAt { get; set; }
 
 
     }

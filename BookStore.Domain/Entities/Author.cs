@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace BookStore.Domain.Entities
 {
-    public class Author : BaseEntiry
+    public class Author : BaseEntity
     {
         public string FullName { get; set; }
         public int BirthYear { get; set; }

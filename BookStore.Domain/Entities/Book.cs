@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace BookStore.Domain.Entities
 {
-    public class Book : BaseEntiry
+    public class Book : BaseEntity
     {
 
         public string Title { get; set; }
@@ -15,7 +15,6 @@ namespace BookStore.Domain.Entities
 
         public int PublishYear { get; set; }
 
-        public DateTime CreatedAt { get; set; }
 
         public int Stock { get; set; }
 

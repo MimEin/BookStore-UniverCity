@@ -6,14 +6,13 @@ using System.Threading.Tasks;
 
 namespace BookStore.Domain.Entities
 {
-    public class OtpLog : BaseEntiry
+    public class OtpLog : BaseEntity
     {
 
         public int CustomerId { get; set; }
 
         public string Code { get; set; }
 
-        public DateTime CreatedAt { get; set; }
 
         public bool IsUsed { get; set; }
     }

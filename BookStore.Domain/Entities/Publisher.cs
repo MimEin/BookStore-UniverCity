@@ -6,12 +6,11 @@ using System.Threading.Tasks;
 
 namespace BookStore.Domain.Entities
 {
-    public class Publisher : BaseEntiry
+    public class Publisher : BaseEntity
     {
         public string Name { get; set; }
         public string City { get; set; }
         public string PhoneNumber { get; set; }
-        public DateTime CreatedAt { get; set; }
 
 
 

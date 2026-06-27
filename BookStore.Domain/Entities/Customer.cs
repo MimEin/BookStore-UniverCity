@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace BookStore.Domain.Entities
 {
-    public class Customer : BaseEntiry
+    public class Customer : BaseEntity
     {
 
         public string FullName { get; set; }
@@ -19,7 +19,6 @@ namespace BookStore.Domain.Entities
 
         public string PasswordHash { get; set; }
 
-        public DateTime CreatedAt { get; set; }
 
         public bool IsActive { get; set; }
     }
