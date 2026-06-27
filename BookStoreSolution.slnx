@@ -15,6 +15,7 @@
     <Project Path="BookStore.Persistence/BookStore.Persistence.csproj" />
   </Folder>
   <Folder Name="/Solution Items/">
+    <File Path="README.md" />
     <File Path="Seting.gitignore" />
   </Folder>
 </Solution>
