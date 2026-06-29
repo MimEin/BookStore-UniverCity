@@ -16,5 +16,9 @@ namespace BookStore.Domain.Entities
         public int Quantity { get; set; }
 
         public decimal UnitPrice { get; set; }
+
+        public Order Order { get; set; }
+
+        public Book Book { get; set; }
     }
 }

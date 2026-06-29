@@ -15,5 +15,7 @@ namespace BookStore.Domain.Entities
 
 
         public bool IsUsed { get; set; }
+
+        public Customer Customer { get; set; }
     }
 }

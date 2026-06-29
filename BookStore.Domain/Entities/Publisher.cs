@@ -12,7 +12,7 @@ namespace BookStore.Domain.Entities
         public string City { get; set; }
         public string PhoneNumber { get; set; }
 
-
+        public ICollection<Book> Books { get; set; }
 
     }
 }

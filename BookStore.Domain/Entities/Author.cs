@@ -12,5 +12,7 @@ namespace BookStore.Domain.Entities
         public int BirthYear { get; set; }
         public string Country { get; set; }
 
+        public ICollection<Book> Books { get; set; }
+
     }
 }

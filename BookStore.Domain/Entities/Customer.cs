@@ -21,5 +21,10 @@ namespace BookStore.Domain.Entities
 
 
         public bool IsActive { get; set; }
+
+
+        public ICollection<Order> Orders { get; set; }
+
+        public ICollection<OtpLog> OtpLogs { get; set; }
     }
 }

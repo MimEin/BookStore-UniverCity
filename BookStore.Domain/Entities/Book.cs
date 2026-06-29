@@ -26,5 +26,17 @@ namespace BookStore.Domain.Entities
 
 
 
+        //navigation property
+        public Author Author { get; set; }
+
+        public Category Category { get; set; }
+
+        public Publisher Publisher { get; set; }
+
+        public ICollection<OrderItem> OrderItems { get; set; }
+
+        public ICollection<Tag> Tags { get; set; }
+
+
     }
 }
